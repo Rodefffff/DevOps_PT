@@ -21,7 +21,7 @@ services:
         max-file: "3"
 
 backend:
-    image: ghcr.io/${GITHUB_REPOSITORY_OWNER}/devops-pet-app:latest
+    build: ./app
     container_name: fastapi_backend
     restart: unless-stopped
     environment:
